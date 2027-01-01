@@ -11,8 +11,9 @@ import {
 import type { TeacherTab, UserAccount } from '../types';
 import { EMBLEM_SRC } from './AppShell';
 import { ResilientImage } from './ResilientImage';
+import teacherAvatarImage from '../assets/images/teacher_3d_avatar_1795037466487.jpg';
 
-export const TEACHER_AVATAR_SRC = '/src/assets/images/teacher_3d_avatar_1795037466487.jpg';
+export const TEACHER_AVATAR_SRC = teacherAvatarImage;
 
 interface TeacherShellProps {
   teacher: UserAccount;

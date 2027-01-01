@@ -10,10 +10,13 @@ import {
 } from 'lucide-react';
 import type { AppTab, UserAccount } from '../types';
 import { ResilientImage } from './ResilientImage';
+import emblemImage from '../assets/images/learner_compass_emblem_1795036741970.jpg';
+import avatarImage from '../assets/images/learner_3d_avatar_1795036741726.jpg';
+import mountainImage from '../assets/images/roadmap_mountain_peak_1795036743364.jpg';
 
-export const EMBLEM_SRC = '/src/assets/images/learner_compass_emblem_1795036741970.jpg';
-export const AVATAR_SRC = '/src/assets/images/learner_3d_avatar_1795036741726.jpg';
-export const MOUNTAIN_SRC = '/src/assets/images/roadmap_mountain_peak_1795036743364.jpg';
+export const EMBLEM_SRC = emblemImage;
+export const AVATAR_SRC = avatarImage;
+export const MOUNTAIN_SRC = mountainImage;
 
 interface AppShellProps {
   user: UserAccount;
