@@ -1,6 +1,6 @@
 {
-  "name": "Learner Compass — Future Fit Learning Solutions",
-  "description": "Mobile-first educational guidance, unified onboarding, immutable psychometric assessment insights, Kenya DPA 2019 privacy governance, and Buddy AI.",
+  "name": "Future Fit Arc — Education Intelligence Platform",
+  "description": "Future Fit Arc unifies Learner Compass, Teacher Catalyst, Parent Portal, and School Nexus with Kenya DPA 2019 privacy governance and immutable psychometric assessment insights.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
